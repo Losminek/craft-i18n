@@ -75,6 +75,7 @@ As surveyed on 2026-10-16 (VectorCraft recounted 2026-10-18). Locale counts excl
 | EffectCraft | Rust tables | 10 | none | no |
 | DeckCraft | none | 0 | – | no |
 | SoundCraft | none | 0 | – | no |
+| StencilCraft | TSV (shared) | 27 initial partial catalogs (2026-11-29) | none | catalogs; app pin pending |
 
 ## Open decisions
 
